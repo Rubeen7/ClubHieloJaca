@@ -1,0 +1,83 @@
+.contenedor-clasificacion {
+    width: 95%;
+    max-width: 1000px;
+    margin: 20px auto;
+    overflow-x: auto;
+    background-color: var(--fondo-cristal);
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+    padding: 20px;
+}
+
+.tabla-clasificacion {
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--color-texto);
+    font-size: 0.9rem;
+}
+
+.tabla-clasificacion th,
+.tabla-clasificacion td {
+    padding: 10px 8px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-clasificacion th {
+    background-color: var(--color-primario);
+    color: var(--texto-claro);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.tabla-clasificacion tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.tabla-clasificacion tr:hover {
+    background-color: #ddd;
+    transition: background-color 0.3s ease;
+}
+
+.tabla-clasificacion .equipo {
+    text-align: left;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.escudo-tabla {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.destacado {
+    font-weight: bold;
+    background-color: rgba(212, 12, 28, 0.1);
+}
+
+.nota-pie {
+    text-align: left;
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Responsividad para móviles */
+@media (max-width: 768px) {
+
+    .tabla-clasificacion th,
+    .tabla-clasificacion td {
+        padding: 8px 4px;
+        font-size: 0.8rem;
+    }
+
+    .escudo-tabla {
+        display: none;
+        /* Ocultar escudos en móvil para ahorrar espacio */
+    }
+}
